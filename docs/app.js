@@ -113,7 +113,16 @@ function toOromoNumber(number) {
   return numbers[tens] + " " + numbers[units].toLowerCase();
 }
 
+
 function speakNumber(number) {
+  if (number === 12) {
+    const audio = new Audio("audio/B-12.mp3");
+    audio.play().catch(error => {
+      console.log("Audio playback failed:", error);
+    });
+    return;
+  }
+
   const letters = {
     B: "B",
     I: "I",
@@ -134,6 +143,7 @@ function speakNumber(number) {
   speechSynthesis.cancel();
   speechSynthesis.speak(speech);
 }
+
 
 
 function updateBoard(number) {
