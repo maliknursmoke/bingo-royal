@@ -117,7 +117,7 @@ function toOromoNumber(number) {
 function speakNumber(number) {
   const letter = getLetter(number);
 
-  if (letter === "B")  || letter === "I") {
+  if (letter === "B" || letter === "I") {
     const audio = new Audio(`audio/B-${number}.mp3`);
     audio.play().catch(error => {
       console.log("Audio playback failed:", error);
