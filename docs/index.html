@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081426">
+  <title>Bingo Royal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="crown">♛</div>
+      <div>
+        <h1>BINGO ROYAL</h1>
+        <p>THE CLASSIC BINGO CALLER</p>
+      </div>
+    </div>
+    <button id="fullscreenBtn" class="small-btn">⛶ Fullscreen</button>
+  </header>
+
+  <main class="container">
+    <section class="caller">
+      <p class="eyebrow">NOW CALLING</p>
+      <div id="currentNumber" class="ball">--</div>
+      <h2 id="currentLabel">Ready to play?</h2>
+      <p id="status">Press START to begin your game.</p>
+
+      <div class="controls">
+        <button id="startBtn" class="primary">▶ START</button>
+        <button id="stopBtn" class="secondary" disabled>Ⅱ STOP</button>
+        <button id="resumeBtn" class="secondary" disabled>▶ RESUME</button>
+      </div>
+
+      <div class="voice-controls">
+        <span>🔊 Voice announcements</span>
+        <button id="testVoiceBtn">TEST VOICE</button>
+      </div>
+      <p class="interval">Automatic call interval: 10 seconds</p>
+    </section>
+
+    <section class="board-section">
+      <div class="section-heading">
+        <h2>NUMBER BOARD</h2>
+        <span id="count">0 / 75 CALLED</span>
+      </div>
+      <div class="board" id="board"></div>
+    </section>
+
+    <section class="history-section">
+      <h2>CALL HISTORY</h2>
+      <div id="history" class="history">
+        No numbers called yet.
+      </div>
+    </section>
+
+    <section class="bottom-controls">
+      <button id="newGameBtn" class="new-game">↻ NEW GAME</button>
+    </section>
+  </main>
+
+  <footer>
+    BINGO ROYAL · CLASSIC 75-BALL BINGO
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

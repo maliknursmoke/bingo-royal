@@ -1,0 +1,433 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #081426;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 5%;
+  background: #101f35;
+  border-bottom: 2px solid #c99a35;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.crown {
+  font-size: 42px;
+  color: #e6b84c;
+}
+
+.brand h1 {
+  color: #f0c45c;
+  font-size: 23px;
+  letter-spacing: 2px;
+}
+
+.brand p {
+  color: #aab7c8;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.small-btn {
+  padding: 10px 14px;
+  background: #263b57;
+  color: white;
+}
+
+.container {
+  width: 94%;
+  max-width: 1050px;
+  margin: 25px auto;
+}
+
+.caller {
+  text-align: center;
+  background: #12243c;
+  border: 1px solid #344966;
+  border-radius: 18px;
+  padding: 28px 15px;
+}
+
+.eyebrow {
+  color: #e9bd55;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.ball {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 155px;
+  height: 155px;
+  margin: 20px auto;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff1b5, #e2ad39 65%, #9b661b);
+  color: #101f35;
+  font-size: 58px;
+  font-weight: bold;
+  border: 7px solid #f8d982;
+  box-shadow: 0 0 35px #d6a63b55;
+}
+
+.caller h2 {
+  color: #f3d17a;
+  margin-bottom: 8px;
+}
+
+#status {
+  color: #b8c5d5;
+  font-size: 14px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.controls button {
+  padding: 14px 23px;
+  font-size: 15px;
+}
+
+.primary {
+  background: #e6b447;
+  color: #101f35;
+}
+
+.secondary {
+  background: #304763;
+  color: white;
+}
+
+.voice-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #c6d1df;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+
+#testVoiceBtn {
+  background: #263b57;
+  color: #f3d17a;
+  padding: 9px 14px;
+}
+
+.interval {
+  color: #91a3b9;
+  font-size: 12px;
+  margin-top: 18px;
+}
+
+.board-section,
+.history-section {
+  margin-top: 28px;
+  background: #12243c;
+  border: 1px solid #344966;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  gap: 10px;
+}
+
+.section-heading h2,
+.history-section h2 {
+  color: #f0c45c;
+  font-size: 17px;
+}
+
+.section-heading span {
+  color: #b5c4d5;
+  font-size: 12px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 7px;
+}
+
+.column-title {
+  background: #d5a63f;
+  color: #101f35;
+  text-align: center;
+  padding: 10px 2px;
+  font-weight: bold;
+  font-size: 19px;
+  border-radius: 6px;
+}
+
+.number {
+  background: #263b57;
+  color: #e7edf5;
+  text-align: center;
+  padding: 11px 2px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  border: 1px solid #3c5270;
+}
+
+.number.called {
+  background: #d5a63f;
+  color: #101f35;
+  border-color: #ffe08a;
+}
+
+.number.latest {
+  outline: 3px solid white;
+  outline-offset: -3px;
+}
+
+.history {
+  margin-top: 15px;
+  color: #c2cedd;
+  line-height: 2;
+  word-break: break-word;
+}
+
+.history span {
+  display: inline-block;
+  background: #263b57;
+  color: #f3d17a;
+  padding: 5px 9px;
+  margin: 3px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.bottom-controls {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.new-game {
+  background: #a83b43;
+  color: white;
+  padding: 14px 30px;
+  font-size: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  color: #8192a8;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 480px) {
+  .brand h1 {
+    font-size: 18px;
+  }
+
+  .brand p {
+    font-size: 8px;
+  }
+
+  .crown {
+    font-size: 32px;
+  }
+
+  .ball {
+    width: 135px;
+    height: 135px;
+    font-size: 48px;
+  }
+
+  .controls button {
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+
+  .board-section {
+    padding: 12px;
+  }
+
+  .number {
+    padding: 10px 1px;
+    font-size: 13px;
+  }
+}
+
+/* Compact full-screen bingo layout */
+.container {
+  max-width: 1100px;
+  width: 96%;
+  margin: 10px auto;
+}
+
+.header {
+  padding: 8px 3%;
+}
+
+.caller {
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.eyebrow {
+  font-size: 10px;
+}
+
+.ball {
+  width: 85px;
+  height: 85px;
+  font-size: 36px;
+  margin: 7px auto;
+  border-width: 4px;
+}
+
+.caller h2 {
+  font-size: 17px;
+  margin-bottom: 3px;
+}
+
+#status {
+  font-size: 11px;
+}
+
+.controls {
+  margin: 10px 0;
+  gap: 6px;
+}
+
+.controls button {
+  padding: 9px 15px;
+  font-size: 12px;
+}
+
+.voice-controls {
+  font-size: 11px;
+}
+
+.interval {
+  margin-top: 7px;
+  font-size: 10px;
+}
+
+.board-section {
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.section-heading {
+  margin-bottom: 7px;
+}
+
+.section-heading h2 {
+  font-size: 14px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.bingo-column {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.column-title {
+  padding: 5px 2px;
+  font-size: 15px;
+}
+
+.number {
+  padding: 3px 1px;
+  font-size: 11px;
+  min-height: 20px;
+}
+
+.history-section {
+  margin-top: 8px;
+  padding: 8px;
+}
+
+.history-section h2 {
+  font-size: 13px;
+}
+
+.history {
+  margin-top: 5px;
+  line-height: 1.5;
+  font-size: 11px;
+}
+
+.history span {
+  padding: 3px 5px;
+  margin: 2px;
+  font-size: 10px;
+}
+
+.bottom-controls {
+  margin: 8px 0;
+}
+
+.new-game {
+  padding: 8px 18px;
+  font-size: 12px;
+}
+
+footer {
+  padding: 6px;
+  font-size: 9px;
+}
+
+@media (max-height: 750px) {
+  .history-section,
+  footer {
+    display: none;
+  }
+
+  .number {
+    min-height: 17px;
+    padding: 2px 1px;
+  }
+}
