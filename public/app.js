@@ -115,25 +115,18 @@ function toOromoNumber(number) {
 
 
 function speakNumber(number) {
-  if (number === 12) {
-    const audio = new Audio("audio/B-12.mp3");
+  const letter = getLetter(number);
+
+  if (letter === "B") {
+    const audio = new Audio(`audio/B-${number}.mp3`);
     audio.play().catch(error => {
       console.log("Audio playback failed:", error);
     });
     return;
   }
 
-  const letters = {
-    B: "B",
-    I: "I",
-    N: "N",
-    G: "G",
-    O: "O"
-  };
-
-  const letter = getLetter(number);
   const speech = new SpeechSynthesisUtterance(
-    letters[letter] + " " + toOromoNumber(number)
+    letter + " " + toOromoNumber(number)
   );
 
   speech.lang = "om-ET";
